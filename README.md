@@ -150,3 +150,7 @@ Além disso, foram definidos prompts e orientações específicas para direciona
 * estruturação das respostas
 
  O treinamento foi realizado de forma iterativa, com testes e ajustes contínuos, até alcançar um padrão de resposta mais objetivo, prático e orientado à ação.
+
+## 📂 Materiais do Projeto
+
+- 📄 [Contexto e Objetivo](https://github.com/becastark/miniguia-estudos-notebooklm/blob/main/Diretrizes%20de%20Atendimento%20e%20Constru%C3%A7%C3%A3o%20de%20Respostas.docx)
