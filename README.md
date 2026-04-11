@@ -4,7 +4,7 @@ Projeto desenvolvido como parte do curso da DIO
 
 ## Contexto
 
-Este projeto foi desenvolvido como parte de uma atividade prática do curso da DIO (Digital Innovation One), sendo o meu primeiro projeto utilizando a ferramenta NotebookLM.
+Este projeto foi desenvolvido como parte de uma atividade prática do curso da DIO, sendo o meu primeiro projeto utilizando a ferramenta NotebookLM.
 
 A proposta da atividade era livre, permitindo a escolha de qualquer tema. Diante disso, optei por trabalhar com algo que estivesse conectado à minha realidade e aos desafios que observo no dia a dia. A ideia surgiu a partir da percepção de que, no cotidiano, muitas atividades como organizar tarefas, resolver problemas ou planejar ações são realizadas de forma intuitiva, sem método definido. Isso pode gerar desorganização, retrabalho e baixa eficiência. Como forma de me desafiar e, ao mesmo tempo, criar algo útil, escolhi desenvolver um sistema baseado na aplicação prática de ferramentas da Administração, com foco em organização, planejamento, análise e tomada de decisão. Este projeto representa não apenas um exercício técnico, mas também uma iniciativa de transformar conhecimento teórico em algo aplicável no cotidiano.
 
